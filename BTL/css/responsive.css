@@ -1,0 +1,98 @@
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .nav {
+        padding: 15px 20px;
+    }
+
+    .nav-items {
+        gap: 20px;
+    }
+
+    .search input {
+        width: 150px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    .nav-items {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        margin-top: 15px;
+        gap: 15px;
+    }
+
+    .search {
+        order: 2;
+    }
+
+    .user-actions {
+        order: 1;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    header .container {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+        margin: 15px 0;
+    }
+
+    .header-right {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-items {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .search input {
+        width: 120px;
+    }
+
+    .user-actions {
+        gap: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filters button {
+        margin: 5px;
+    }
+} 

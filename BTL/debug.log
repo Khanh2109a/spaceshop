@@ -1,0 +1,170 @@
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+    [price] => 6290000
+    [memory] => 256GB
+    [color] => Titan Tự Nhiên
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+    [price] => 3990000
+    [memory] => 256GB
+    [color] => Titan Tự Nhiên
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+    [price] => 3990000
+    [memory] => 256GB
+    [color] => Titan Tự Nhiên
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+    [price] => 3990000
+    [memory] => 256GB
+    [color] => Titan Tự Nhiên
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+    [price] => 4290000
+    [storage] => 128GB
+    [color] => Titan Tự Nhiên
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+    [price] => 7990000
+    [storage] => 512GB
+    [color] => Titan Sa Mạc
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+    [price] => 3990000
+    [storage] => 128GB
+    [color] => Titan Đen
+)
+Array
+(
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+)
+Array
+(
+    [action] => add
+    [product_id] => 24
+    [quantity] => 1
+)
+Array
+(
+    [action] => add
+    [product_id] => 23
+    [quantity] => 1
+    [price] => 3490000
+    [storage] => 128GB
+    [color] => Titan Đen
+)
+Array
+(
+    [action] => add
+    [product_id] => 23
+    [quantity] => 1
+    [price] => 3490000
+    [storage] => 128GB
+    [color] => Titan Đen
+)
+Array
+(
+    [action] => add
+    [product_id] => 23
+    [quantity] => 1
+    [price] => 3490000
+    [storage] => 128GB
+    [color] => Titan Đen
+)
+Array
+(
+)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)
+SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`mobile_store`.`cart`, CONSTRAINT `cart_color_fk` FOREIGN KEY (`color_id`) REFERENCES `colors` (`id`) ON DELETE CASCADE)

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý sản phẩm - Admin CellPhones</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <nav class="admin-nav">
+            <h2>Admin Panel</h2>
+            <ul>
+                <li><a href="products.html" class="active">Sản phẩm</a></li>
+                <li><a href="orders.html">Đơn hàng</a></li>
+                <li><a href="users.html">Người dùng</a></li>
+                <li><a href="#" id="logoutBtn">Đăng xuất</a></li>
+            </ul>
+        </nav>
+        
+        <main class="admin-content">
+            <div class="content-header">
+                <h1>Quản lý sản phẩm</h1>
+                <button id="addProductBtn">Thêm sản phẩm mới</button>
+            </div>
+
+            <div class="product-list">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Hình ảnh</th>
+                            <th>Tên sản phẩm</th>
+                            <th>Giá</th>
+                            <th>Thương hiệu</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productTableBody">
+                        <!-- Sẽ được thêm bằng JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal thêm/sửa sản phẩm -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <h2>Thêm sản phẩm mới</h2>
+            <form id="productForm">
+                <div class="form-group">
+                    <label>Tên sản phẩm</label>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label>Giá</label>
+                    <input type="number" name="price" required>
+                </div>
+                <div class="form-group">
+                    <label>Thương hiệu</label>
+                    <select name="brand" required>
+                        <option value="apple">iPhone</option>
+                        <option value="samsung">Samsung</option>
+                        <option value="xiaomi">Xiaomi</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Hình ảnh</label>
+                    <input type="file" name="image" accept="image/*">
+                </div>
+                <div class="form-group">
+                    <label>Mô tả</label>
+                    <textarea name="description"></textarea>
+                </div>
+                <button type="submit">Lưu</button>
+                <button type="button" class="close-modal">Hủy</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../js/admin.js"></script>
+</body>
+</html> 
